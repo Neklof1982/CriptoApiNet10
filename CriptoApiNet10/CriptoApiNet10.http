@@ -1,0 +1,6 @@
+@CriptoApiNet10_HostAddress = http://localhost:5149
+
+GET {{CriptoApiNet10_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
